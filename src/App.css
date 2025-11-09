@@ -1,0 +1,818 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding-left: 0;
+}
+
+
+.app {
+  padding: 20px;
+  margin: 100px;
+  max-width: 1400px;
+  width: 100%;
+  /* font-family: arimo; */
+}
+
+.header_section {
+  height: 60px;
+  text-align: left;
+  /* padding-bottom: 10px; */
+  border-bottom: 1px solid #555555;
+  padding-left: 100px;
+
+}
+
+.header_section h1 {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  height: 28px;
+  width: 191px;
+  font-size: 24px;
+  font-weight: 700;
+
+}
+
+
+.container {
+  padding: 20px;
+}
+
+.greetings {
+  /* font-family: arimo; */
+  padding-left: 100px;
+  width: 406px;
+  height: 55px;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+
+}
+
+/* display cards */
+
+.summary {
+  display: flex;
+  height: 167px;
+  width: 1200px;
+  padding-top: 40px;
+  padding-left: 100px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  text-align: center;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  width: 387px;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  justify-content: space-between;
+  text-align: center;
+
+}
+
+.card h4 {
+  color: #b5b5b5;
+  font-weight: 400;
+  font-size: 24px;
+  width: 200px;
+  height: 0px;
+  /* padding-top: 12px; */
+  padding-left: 95px;
+
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: 700;
+  font-size: 48px;
+  width: 200px;
+  height: 55px;
+  padding-bottom: 30px;
+  padding-left: 95px;
+  ;
+}
+
+.card:hover {
+  background: #f2f3ff;
+}
+
+
+/* filter-action */
+
+.filters-action {
+  max-width: 1200px;
+  height: 48px;  
+  margin-top: 40px;
+  padding-left: 100px;
+}
+
+/* .filters input {
+  width: 100px;
+  height: 48px;
+  border: 2px solid #b5b5b5;
+  border-radius: 40px;
+  background: #f5f5f5;
+} */
+
+.search-box{
+  position: relative;
+  display: inline-block;
+}
+
+.search-box input{
+   width: 63px;
+  height: 33px;
+  padding: 8px 13px 8px 36px;
+  outline: none;
+  font-size: 16px;
+  border: 2px solid #b5b5b5;
+  border-radius: 40px;
+  background: #f5f5f5;
+  gap: 8px;
+}
+
+.search-box input:focus{
+  border-color: #9e9494;
+}
+
+/* icon inside input */
+.search-box .search-icon{
+    position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none; /* so clicks focus input */
+}
+
+.search-box .search-icon img {
+  width: 24px;
+  height: 24px;
+  opacity: 0.6;
+}
+
+.filters{
+   gap: 7px;
+    display: flex;
+  flex-wrap: wrap;   /* so they don’t overflow */
+  align-items: center;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  width: 144px;
+  height: 52px;
+  padding: 5px 12px 10px 12px;
+  border: none;
+  border-radius: 20px;
+  background: #f5f5f5;
+  color: black;
+  cursor: pointer;
+   gap: 10px;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.filter-btn:hover {
+  background: #959393;
+  color: white;
+
+}
+
+
+.filter-btn img{
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  padding-right: 10px;
+ 
+}
+
+.action-btn {
+  width: 147px;
+   height: 48px;
+   margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #5c6aff;
+  color: white;
+  cursor: pointer;
+}
+
+
+.action-btn:hover {
+  background-color: #101eb6;
+} 
+
+
+/* chart and table display  */
+
+.display-action {
+  display: flex;
+  flex-direction: column;
+  width: 1200px;
+  /* height: 877px; */
+  gap: 42px;
+  justify-content: space-between;
+  margin-top: 40px auto;
+  margin-left: 80px;
+}
+
+
+.display-chart{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  /* width: 1200px;
+  height: 450px;
+  gap: 25px;
+  margin-bottom: 15px; */
+}
+
+/* pie chart */
+
+.chart-box {
+  flex:1;
+  height: 389px;
+  width: 692px;
+  /* border: 1px solid black; */
+  padding: 20px;         /* instead of padding-right */
+  box-sizing: border-box;
+}
+
+.chart-sect{
+  /* height: 389px;
+  width: 692px;
+  border: 1px solid black;
+  padding-right: 30px; */
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  height: 100%;
+}
+
+.chart-wrapper {
+  flex: 1;
+  min-height: 250px;
+  height: 100%;      /* now ResponsiveContainer can read it */
+}
+
+.legend {
+  list-style:none;
+  padding: 0;
+  margin: 0;
+}
+.legend li {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.legend .color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.legend .travel { background: #4F46E5; }   /* blue */
+.legend .groceries { background: #F97316; } /* orange */
+.legend .food { background: #F87171; }     /* red */
+.legend .health { background: #10B981; }   /* green */
+
+
+
+/* bar graph */
+
+/* .bar-box{
+  flex: 1;
+  /* height: 481px;
+  width: 483px; */
+   /* min-width: 480px; */
+  /* max-width: 500px; */
+  /* border: 1px solid black; */
+  /* padding: 20px;         /* instead of padding-right */
+  /* box-sizing: border-box; */  
+
+/* .bar-sect{
+  display: flex;
+  gap: 18px;
+  align-items: flex-end;
+  justify-content: center;
+  height: 100%;
+  min-height: 30px;;
+
+} */
+
+
+.bar-box {
+  flex: 1;
+  min-width: 320px;
+  max-width: 483px;   /* keep your width */
+  height: 390px;      /* keep your height */
+  /* border: 1px solid #eee; */
+
+  padding: 20px;
+
+ 
+}
+
+.bar-title {
+  font-size: 18px;
+  font-weight: 600;
+ 
+}
+
+
+
+/* Expense table */
+
+.expense-table {
+  margin-top: 40px;
+  width: 1200px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 24px;
+  border: 2px solid #b5b5b5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 90px;
+  margin-left: 34px;
+  text-align: center;
+}
+
+/* .expense-table thead{
+  background: white;
+} */
+
+.expense-table th,
+.expense-table td {
+  height: 58px;
+  border-bottom: 1px solid #b5b5b5;
+  padding: 12px 16px;
+  padding-left: 40px;
+  
+}
+
+.expense-table th {
+  background: white;
+  border-bottom: 1px solid white;
+  font-weight: 600;
+  padding-left: 40px;
+}
+
+.expense-table tr:hover {
+  background: #fafafa;
+}
+
+.btn-edit {
+  height: 42px;
+  border-radius: 8px;
+  background: #f2f3ff;
+  color: black;
+  padding: 8px 20px 8px 20px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.btn-edit:hover {
+  background: #939496;
+}
+
+.btn-delete {
+  height: 42px;
+  background: #ffe1e1;
+  color: black;
+  padding: 8px 20px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+
+
+
+
+/* AddBudget */
+.addbudget {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.addbudget-box {
+
+  width: 520px;
+  height: 260px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px 40px 24px 40px;
+  gap: 10px;
+
+}
+
+.addbudget-header {
+  
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  align-items: center;
+  border-bottom: 1px solid black;
+  /* justify-content: space-between; */
+}
+
+.addbudget-header h3 { 
+  margin: 0; 
+  font-size: 18px; 
+}
+.close-btn  {
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  padding-left: 30px;
+  gap: 10px;
+  background: white;
+  padding-right: 30px;
+  cursor: pointer;
+  border: none;
+
+}
+
+
+.addbudget-form {
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px;
+ 
+}
+
+.addbudget-form input{
+  
+   border: 1px solid #ccc; 
+   border-radius: 8px;
+    width: 100%;
+    height: 51px;
+    border: 1px solid #8e8e93;
+    justify-content: space-between;
+   
+  
+}
+
+.req { 
+  color: red; 
+  margin-left: 3px; 
+}
+
+.addbudget-action {
+  width: 440px;
+  height: 148px;
+  gap: 24px;
+}
+
+
+.addbudget-submit  {
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  height: 51px;
+}
+
+.addbudget-submit button:hover {
+  background: #1d4ed8;
+}
+
+
+
+/* Add Expense */
+.addexpense {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.addexpense-box {
+
+  width: 520px;
+  height: 524px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px 40px 24px 40px;
+  gap: 10px;
+
+}
+
+.addexpense-header {
+  
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  align-items: center;
+  border-bottom: 1px solid black;
+  /* justify-content: space-between; */
+}
+
+.addexpense-header h3 { 
+  margin: 0; 
+  font-size: 18px; 
+}
+.close-btn  {
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  padding-left: 30px;
+  gap: 10px;
+  background: white;
+  padding-right: 30px;
+  cursor: pointer;
+  border: none;
+
+}
+
+
+.addexpense-form {
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px;
+ 
+}
+
+.addexpense-form input{  
+   border: 1px solid #ccc; 
+   border-radius: 8px;
+    width: 100%;
+    height: 51px;
+    border: 1px solid #8e8e93;
+    justify-content: space-between;
+}
+
+.addexpense-form select{  
+   border: 1px solid #ccc; 
+   border-radius: 8px;
+    width: 100%;
+    height: 51px;
+    border: 1px solid #8e8e93;
+    justify-content: space-between;
+}
+
+.req { 
+  color: red; 
+  margin-left: 3px; 
+}
+
+.addexpense-action {
+  width: 440px;
+  height: 148px;
+  gap: 24px;
+}
+
+
+.addexpense-submit  {
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  height: 51px;
+}
+
+.addexpense-submit button:hover {
+  background: #1d4ed8;
+}
+
+
+/* Delete Expense */
+.delete-window{
+position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-box{
+  display: flex;
+  flex-direction: column;
+  width: 520px;
+  height: 349px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px 40px 24px 40px;
+  gap: 10px;
+}
+
+.delete-icon img{
+  height:120px;
+  width: 120px;
+  padding-left: 220px;
+}
+
+
+
+.delete-header {
+   height: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.delete-header h2 {
+ margin: 0; 
+  font-size: 18px; 
+   font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.delete-header p {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.delete-action {
+  padding-left: 50px;
+  margin-top: 80px;
+  display: flex;
+  width: 440px;
+  height: 48px;
+  gap: 16px;
+}
+
+.expense-cancel {
+  width: 212px;
+  height: 48px;
+  background: #e7e8ff;
+  border: 1px solid #5c6aff;
+  padding: 8px 12px 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.expense-cancel:hover {
+  background: #3e4ceb;;
+}
+
+.expense-delete {
+  width: 212px;
+  height: 48px;
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 8px 12px 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.expense-delete:hover {
+  background: darkred;
+}
+
+
+
+
+/* Edit Expense */
+.editexpense {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.editexpense-box {
+
+  width: 520px;
+  height: 524px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px 40px 24px 40px;
+  gap: 10px;
+
+}
+
+.editexpense-header {
+  
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  align-items: center;
+  border-bottom: 1px solid black;
+  /* justify-content: space-between; */
+}
+
+.editexpense-header h3 { 
+  margin: 0; 
+  font-size: 18px; 
+}
+.close-btn  {
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  padding-left: 30px;
+  gap: 10px;
+  background: white;
+  padding-right: 30px;
+  cursor: pointer;
+  border: none;
+
+}
+
+
+.editexpense-form {
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px;
+ 
+}
+
+.editexpense-form input{  
+   border: 1px solid #ccc; 
+   border-radius: 8px;
+    width: 100%;
+    height: 51px;
+    border: 1px solid #8e8e93;
+    justify-content: space-between;
+}
+
+.editexpense-form select{  
+   border: 1px solid #ccc; 
+   border-radius: 8px;
+    width: 100%;
+    height: 51px;
+    border: 1px solid #8e8e93;
+    justify-content: space-between;
+}
+
+.req { 
+  color: red; 
+  margin-left: 3px; 
+}
+
+.editexpense-action {
+  width: 440px;
+  height: 148px;
+  gap: 24px;
+}
+
+
+.editexpense-submit  {
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  height: 51px;
+}
+
+.editexpense-submit button:hover {
+  background: #1d4ed8;
+}
